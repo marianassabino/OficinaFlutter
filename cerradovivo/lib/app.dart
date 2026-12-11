@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:cerradovivo/screens/home_page.dart';
+import 'package:cerradovivo/pages/home_page.dart';
 
 class CerradoVivoApp extends StatelessWidget {
   const CerradoVivoApp({super.key});
@@ -10,7 +10,7 @@ class CerradoVivoApp extends StatelessWidget {
       title: 'Cerrado Vivo',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 175, 132, 76)),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFAF844C)),
         useMaterial3: true,
       ),
       home: const HomePage(),
